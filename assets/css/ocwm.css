@@ -1,0 +1,114 @@
+/* ========== OCWM Base UI ========== */
+.ocwm-pdp,
+.ocwm-archive-card {
+    font-family: inherit;
+    color: inherit;
+    line-height: 1.4;
+}
+
+/* ========== PDP Hero ========== */
+.ocwm-pdp-hero {
+    margin-bottom: 16px;
+    text-align: center;
+}
+.ocwm-pdp-hero img {
+    max-width: 100%;
+    height: auto;
+    display: inline-block;
+}
+
+/* ========== PDP Price Box ========== */
+.ocwm-pdp-pricebox {
+    margin-bottom: 20px;
+}
+.ocwm-pdp-pricebox .ocwm-price {
+    font-weight: 600;
+    font-size: 1.25em;
+    margin-bottom: 8px;
+}
+.ocwm-pdp-pricebox .ocwm-btn-primary {
+    display: inline-block;
+    background: #0075ff;
+    color: #fff !important;
+    padding: 8px 14px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+.ocwm-pdp-pricebox .ocwm-btn-primary:hover {
+    opacity: 0.9;
+}
+
+/* ========== Offer Table ========== */
+.ocwm-offer-table {
+    margin-top: 24px;
+}
+.ocwm-offer-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.ocwm-offer-table th,
+.ocwm-offer-table td {
+    padding: 8px;
+    border-bottom: 1px solid #e2e2e2;
+    text-align: left;
+}
+.ocwm-offer-table .ocwm-btn-small {
+    background: #0075ff;
+    color: #fff !important;
+    padding: 4px 10px;
+    border-radius: 3px;
+    text-decoration: none;
+    font-size: 0.875em;
+}
+.ocwm-offer-table .ocwm-btn-small:hover {
+    opacity: 0.85;
+}
+
+/* ========== Archive Card ========== */
+.ocwm-archive-card {
+    border: 1px solid #e5e5e5;
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center;
+}
+.ocwm-archive-card .ocwm-archive-img img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
+.ocwm-archive-card .ocwm-archive-title {
+    font-size: 0.95em;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+.ocwm-archive-card .ocwm-archive-price {
+    font-size: 0.9em;
+    color: #222;
+    margin-bottom: 10px;
+}
+.ocwm-archive-card .ocwm-archive-price.ocwm-none {
+    color: #888;
+}
+.ocwm-archive-card .ocwm-btn-primary {
+    display: inline-block;
+    background: #0075ff;
+    color: #fff !important;
+    padding: 6px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.85em;
+}
+.ocwm-archive-card .ocwm-btn-primary:hover {
+    opacity: 0.9;
+}
+
+/* ========== SVG Button ========== */
+.ocwm-svg-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: currentColor;
+}
+.ocwm-svg-btn svg {
+    display: block;
+}
